@@ -19,9 +19,9 @@ $ cp /path/to/your/*.rpm x86_64/
 ### Rebuild indexes
 
 ```
-# dnf install createrepo
-$ cd x86_64/ && createrepo_c .
-$ cd srpm/ && createrepo_c .
+# dnf install createrepo repoview
+$ cd x86_64/ && createrepo_c . && repoview .
+$ cd srpm/ && createrepo_c . && repoview .
 ```
 
 ### Push your RPM packages to repository
