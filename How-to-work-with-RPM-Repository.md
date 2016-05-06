@@ -21,7 +21,7 @@ $ cp /path/to/your/*.rpm x86_64/
 ```
 # dnf install createrepo repoview
 $ cd x86_64/ && createrepo_c . -x "*debuginfo*" && repoview . -i "*debuginfo*"
-$ cd debug/ && createrepo_c . && repoview . 
+$ cd x86_64/debug/ && createrepo_c . && repoview . 
 $ cd srpm/ && createrepo_c . && repoview .
 ```
 
