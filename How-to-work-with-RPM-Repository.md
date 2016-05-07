@@ -13,6 +13,7 @@ $ git clone https://gitlab.com/FedoraUnited/repository.git
 ```
 $ cd repository
 $ cp /path/to/your/*src.rpm srpm/
+$ cp /path/to/your/*debuginfo*.rpm x86_64/debug/
 $ cp /path/to/your/*.rpm x86_64/
 ```
 
