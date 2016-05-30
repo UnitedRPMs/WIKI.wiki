@@ -1,0 +1,27 @@
+First, check our Wiki page for solutions to common problems.
+
+
+## How to file a bug
+
+* Register an account with 'github' (already have a account?, omit it).
+
+* Go to our issue tracker on [GitHub](https://github.com/UnitedRPMs/packages/issues). 
+
+* Search for existing issues using the search field at the top of the page.
+
+## File a new issue including the info listed below
+
+### When filing a new bug, please include:
+
+* Descriptive title - use keywords so others can find your bug (avoiding duplicates).
+
+* Include version and [release](http://www.rpm.org/max-rpm/ch-rpm-file-format.html) of rpm/spec package.
+
+* Steps to trigger the problem that are specific, and repeatable.
+
+* What happens when you follow the steps, and what you expected to happen instead.
+
+* Include the exact text of any error messages if applicable (or upload screenshots).
+
+`fpaste --sysinfo`
+and paste the output link here.
