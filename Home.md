@@ -3,3 +3,5 @@
 ## [How to sign RPM packages](https://github.com/UnitedRPMs/packages/wiki/How-to-sign-RPM-packages)
 
 ## [About updates](https://github.com/UnitedRPMs/packages/wiki/About-updates)
+
+## [How to Report an Issue](https://github.com/UnitedRPMs/packages/wiki/How-to-Report-an-Issue)
