@@ -5,3 +5,5 @@
 ## [About updates](https://github.com/UnitedRPMs/packages/wiki/About-updates)
 
 ## [How to Report an Issue](https://github.com/UnitedRPMs/packages/wiki/How-to-Report-an-Issue)
+
+## [ImportantDependencyLists](http://rpmfusion.org/ImportantDependencyLists#Important_Dependency_lists)
