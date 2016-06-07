@@ -1,4 +1,4 @@
-![](http://s32.postimg.org/ppfd779hh/fedora_united.png)
+![](https://raw.githubusercontent.com/UnitedRPMs/unitedrpms.github.io/master/logo.png)
 
 
 ## [How should I begin to help to UnitedRPMs?](https://github.com/UnitedRPMs/packages/wiki/How-should-I-begin-to-help-to-UnitedRPMs%3F)
