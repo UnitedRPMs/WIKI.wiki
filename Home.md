@@ -1,3 +1,6 @@
+![](http://s32.postimg.org/ppfd779hh/fedora_united.png)
+
+
 ## [How should I begin to help to UnitedRPMs?](https://github.com/UnitedRPMs/packages/wiki/How-should-I-begin-to-help-to-UnitedRPMs%3F)
 
 ## [How to Report an Issue](https://github.com/UnitedRPMs/packages/wiki/How-to-Report-an-Issue)
