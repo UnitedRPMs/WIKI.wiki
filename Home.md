@@ -6,4 +6,6 @@
 
 ## [How to Report an Issue](https://github.com/UnitedRPMs/packages/wiki/How-to-Report-an-Issue)
 
+## [How should I begin to help to UnitedRPMs?](https://github.com/UnitedRPMs/packages/wiki/How-should-I-begin-to-help-to-UnitedRPMs%3F)
+
 ## [Important Dependency Lists](http://rpmfusion.org/ImportantDependencyLists#Important_Dependency_lists)
