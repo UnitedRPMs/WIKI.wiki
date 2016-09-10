@@ -7,9 +7,9 @@ $ gpg --gen-key
 
 * Edit `~/.ssh/config`:
 ```
- Host *.sourceforge.net
-#    User YOUR_OS_USERNAME
-#    IdentityFile ~/.ssh/id_rsa
+Host *.sourceforge.net
+User YOUR_OS_USERNAME
+IdentityFile ~/.ssh/id_rsa
 ```
 
 
