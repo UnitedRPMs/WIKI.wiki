@@ -8,7 +8,7 @@ $ gpg --gen-key
 * Edit `~/.ssh/config`:
 ```
 Host *.sourceforge.net
-User YOUR_OS_USERNAME
+User YOUR_Sourceforge_USERNAME
 IdentityFile ~/.ssh/id_rsa
 ```
 
@@ -38,4 +38,12 @@ IdentityFile ~/.ssh/id_rsa
 ```
 $ cd /path/to/repository
 $ ./add_packages.sh
+```
+
+* Move to the new storage:
+
+```
+# dnf install createrepo repoview git python3-dnf-plugins-extras-repomanage rsync
+$ rsync -av -e ssh SF_USERNAME@frs.sourceforge.net:/home/frs/project/unitedrpms/25/ /path/to/repo/dir/
+$ rsync -av -e ssh SF_USERNAME@frs.sourceforge.net:/home/frs/project/unitedrpms/repository/ /path/to/repo/dir/
 ```
