@@ -1,9 +1,17 @@
 
-* Generate the gpg key and share it:
+* Generate the gpg key, share it and add to your SourceForge account:
 
 ```
 $ gpg --gen-key
 ```
+
+* Edit `~/.ssh/config`:
+```
+ Host *.sourceforge.net
+#    User YOUR_OS_USERNAME
+#    IdentityFile ~/.ssh/id_rsa
+```
+
 
 * Request the URPMS keys from @paulcarroty, @kuboosoft or @sergiomb2
 
@@ -15,7 +23,7 @@ $ gpg --gen-key
 # rpm --import URPMS-GPG-PUBLICKEY-Fedora-24
 ```
 
-* Create the config `~/.rpmmacros`:
+* Create the `~/.rpmmacros`:
 
 ```
 %packager       The UnitedRPMs Project (Key for UnitedRPMs infrastructure) <unitedrpms@protonmail.com>
@@ -23,11 +31,11 @@ $ gpg --gen-key
 %_signature     gpg
 %_gpg_name      The UnitedRPMs Project
 ```
-* Sign packages:
+* Move new packages to `/tmp`
+
+* Run script
 
 ```
-# rpm --addsign *.rpm
-# rpm --resign  *.rpm
+$ cd /path/to/repository
+$ ./add_packages.sh
 ```
-
-The last command is necessary 'cause some packages need to fix signature.
