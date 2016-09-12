@@ -43,7 +43,7 @@ $ ./add_packages.sh
 * Move to the new storage:
 
 ```
-# dnf install createrepo repoview git python3-dnf-plugins-extras-repomanage rsync
+# dnf install createrepo repoview git python3-dnf-plugins-extras-repomanage rsync rpm-sign
 $ rsync -av -e ssh SF_USERNAME@frs.sourceforge.net:/home/frs/project/unitedrpms/25/ /path/to/repo/dir/
 $ rsync -av -e ssh SF_USERNAME@frs.sourceforge.net:/home/frs/project/unitedrpms/repository/ /path/to/repo/dir/
 ```
