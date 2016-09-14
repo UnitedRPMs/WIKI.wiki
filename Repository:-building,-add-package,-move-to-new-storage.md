@@ -40,7 +40,7 @@ $ cd /path/to/repository
 $ ./add_packages.sh
 ```
 
-* Move to the new storage:
+* Move repository to the new storage:
 
 ```
 # dnf install createrepo repoview git python3-dnf-plugins-extras-repomanage rsync rpm-sign
