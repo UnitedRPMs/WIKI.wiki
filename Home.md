@@ -11,8 +11,6 @@
 
 ## [Github Tutorial For Beginners](https://guides.github.com/activities/hello-world/)
 
-## [How to work with our RPM Repository](https://github.com/FedoraUnited/packages/wiki/How-to-work-with-RPM-Repository)
-
-## [How to sign RPM packages](https://github.com/UnitedRPMs/packages/wiki/How-to-sign-RPM-packages)
+## [Repository: building, add package, move to new storage](https://github.com/UnitedRPMs/packages/wiki/Repository:-building,-add-package,-move-to-new-storage)
 
 ## [Important Dependency Lists](http://rpmfusion.org/ImportantDependencyLists#Important_Dependency_lists)
