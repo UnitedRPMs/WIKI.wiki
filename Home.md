@@ -13,4 +13,6 @@
 
 ## [Repository: building, add package, move to new storage](https://github.com/UnitedRPMs/packages/wiki/Repository:-building,-add-package,-move-to-new-storage)
 
+## [Defining dependencies](https://github.com/UnitedRPMs/packages/wiki/Defining-dependencies)
+
 ## [Important Dependency Lists](http://rpmfusion.org/ImportantDependencyLists#Important_Dependency_lists)
