@@ -2,12 +2,17 @@ In general, the information for Requires and Provides is generated automatically
 
 Provides and Obsoletes -- all provides and obsoletes come third, and may be intermixed as they tend to be closely related.
 
-`Requires:       gnupg`
-`Requires(pre):  foo`
-`Requires(postun): foo`
-`Conflicts:      tripwire`
-`Provides:       AIDE+gpg`
-`Obsoletes:      bar`
+`Requires:       gnupg
+
+Requires(pre):  foo
+
+Requires(postun): foo
+
+Conflicts:      tripwire
+
+Provides:       AIDE+gpg
+
+Obsoletes:      bar`
 
 When you create an RPM package, you can declare four types of dependencies:
 
