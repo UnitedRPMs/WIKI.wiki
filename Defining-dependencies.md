@@ -15,7 +15,7 @@ Provides and Obsoletes -- all provides and obsoletes come third, and may be inte
 `Obsoletes:      bar`
 
 
-When you create an RPM package, you can declare four types of dependencies:
+**When you create an RPM package, you can declare four types of dependencies:**
 
 1. If your package requires a capability provided by another, define a requirement.
 
@@ -51,7 +51,7 @@ You can specify version numbers for any of the four types of dependencies. The s
 
 `Conflicts: bash > 2.0`
 
-There are six comparators for version number:
+**There are six comparators for version number:**
 
 1. package < revision requires that the named package has a version number less than revision.
 2. package > revision specifies a package newer than revision.
