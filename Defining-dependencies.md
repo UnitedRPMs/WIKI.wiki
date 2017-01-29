@@ -1,4 +1,13 @@
-In general, the information for Requires and Provides is generated automatically based on RPM's analysis of your code and your spec file, respectively, exception of packages without architecture "noarch" (You can approximate what RPM computes for Requires using the ldd utility) and extreme cases combinated with **epoch** tag (not recommend). However, you can amend those two lists, if needed. In special case, you can use **Conflicts** and **Obsoletes** .
+In general, the information for Requires and Provides is generated automatically based on RPM's analysis of your code and your spec file, respectively, exception of packages without architecture "noarch" (You can approximate what RPM computes for Requires using the ldd utility) and extreme cases combinated with **epoch** tag (not recommend). However, you can amend those two lists, if needed. In special case, you can use **Conflicts** and **Obsoletes**. 
+
+Provides and Obsoletes -- all provides and obsoletes come third, and may be intermixed as they tend to be closely related.
+
+`Requires:       gnupg`
+`Requires(pre):  foo`
+`Requires(postun): foo`
+`Conflicts:      tripwire`
+`Provides:       AIDE+gpg`
+`Obsoletes:      bar`
 
 When you create an RPM package, you can declare four types of dependencies:
 
