@@ -4,11 +4,19 @@ When you create an RPM package, you can declare four types of dependencies:
 
 1. If your package requires a capability provided by another, define a requirement.
 
+`Requires:ffmpeg`
+
 2. If other packages depend on or could eventually depend on a capability in your software, declare the capability your package provides.
+
+`Provides:locomotion`
 
 3. If your software (or part of your software) cannot coexist simultaneously with another package, specify a conflict.
 
+`Conflicts:ffmpeg-mix`
+
 4. If your package deprecates another package or an older version of other software, define what has become obsolete. If your package changes name, you should list the old name as obsolete.
+
+`Obsoletes:libav`
 
 Each dependency is listed separately in the RPM spec file. The syntax is Type: Capability, where Type is one of the four somewhat eponymous tags (Requires, Provides, Conflicts, or Obsoletes) and Capability is the name of an optional version number. If you have more than one Capability to list, enumerate all on the same line, delimited by a space or a comma.
 
