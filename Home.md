@@ -7,6 +7,9 @@
 
 ## [About updates](https://github.com/UnitedRPMs/packages/wiki/About-updates)
 
+## [Our Git repositories and build tools](https://github.com/UnitedRPMs/packages/wiki/Our-Git-repositories-and-build-tools)
+
+
 ***
 
 ## [Github Tutorial For Beginners](https://guides.github.com/activities/hello-world/)
