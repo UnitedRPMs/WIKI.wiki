@@ -13,5 +13,5 @@ We use containers and variuos CI services, also two powerfull tools called "Trav
 
 If you are a member of team; You can't touch a repository after 48/56 hrs, of the recent commit; why? Generally we have our tools building packages with massive dependencies, ffmpeg, x265, x264, libbluray ([Important Dependency Lists](http://rpmfusion.org/ImportantDependencyLists#Important_Dependency_lists) ). 
 
-Then, the results if you touch it in the same instant the git repository, you will broke the automatic massive rebuild.
+Then, the results if you touch it in the same instant the git repository, you will broke the automatic massive rebuild; and it can cause broken packages.
 
