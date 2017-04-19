@@ -2,7 +2,7 @@
 
 # Our Git repositories
 
-Each repository in UnitedRPMs, is possible thanks to contributors; Do you want help us? clone anybody git repository, make your changes, make a pull request; the team will test, if it works; we will merge and sync the change.
+Each repository in UnitedRPMs, is possible thanks to contributors; Do you want help us? clones anybody git repository, make your changes, make a pull request; the team will test, if it works; we will merge and sync the change.
 
 # Our build tools
 
