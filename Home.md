@@ -7,6 +7,8 @@
 
 ## [About updates](https://github.com/UnitedRPMs/packages/wiki/About-updates)
 
+## [Who maintains our packages?](https://github.com/UnitedRPMs/packages/wiki/Our-Git-repositories-and-build-tools)
+
 ## [Our Git repositories and build tools](https://github.com/UnitedRPMs/packages/wiki/Our-Git-repositories-and-build-tools)
 
 
