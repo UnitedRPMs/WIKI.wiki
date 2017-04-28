@@ -9,7 +9,7 @@ We cant follow or track issues from other, because maybe our packages is working
 
 If you are considering mix 3rd Party Repositories, then you should seriously consider how to prevent unintended 'updates' from these side archives from over-writing the packages in UnitedRPMs. 
 
-Another approach is to use the exclude= and includepkgs= options on a per sub-archive basis, in the matching .conf file found in /etc/yum.repos.d/ See: man dnf.conf
+Another approach is to use the `exclude=` and `includepkgs=` options on a per sub-archive basis, in the matching .conf file found in /etc/yum.repos.d/ See: man dnf.conf
 
 The dnf Priorities plug-in can prevent others 3rd party repositories replace our packages, or prevent updates. 
 The priorities plugin can be used to enforce ordered protection of repositories, by associating priorities to repositories. Packages from repositories with a lower priority will never be used to upgrade packages that were installed from a repository with a higher priority. The priorities are also in effect when a new package is installed 
