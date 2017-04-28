@@ -1,7 +1,6 @@
-The packages have no owner; here is contribution... But generally has maintainers:
-
 ![](https://raw.githubusercontent.com/UnitedRPMs/packages/master/maitaniners.png)
 
+The packages have no owner; here is contribution... But generally has maintainers:
 
 1. Who put the repository in github.. (the first maintainer, the responsible direct of the package)
 2. Our maintainers (all)
