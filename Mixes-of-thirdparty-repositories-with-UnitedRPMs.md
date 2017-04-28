@@ -1,6 +1,6 @@
 ![](https://raw.githubusercontent.com/UnitedRPMs/packages/master/Tuxok.png)
 
-Short answer; we don't recommend a mixes of UnitedRPMs with other thirdparty...
+Short answer; we don't recommend mixes of UnitedRPMs with other thirdparty...
 
 # Why?
 We cant follow or track issues from other, because maybe our packages is working fine but the package in repository "B" not.  You can't report a issue from other third-party repository in UnitedRPMs.
