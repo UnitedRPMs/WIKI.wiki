@@ -18,4 +18,5 @@ The priorities plugin can be used to enforce ordered protection of repositories,
 
 ## How to use priority option?
 
-Just open up the files in /etc/yum.repos.d/ and add priority=whatever. the larger the number the lower the priority.
+Just open up the files in /etc/yum.repos.d/ and add `priority=whatever`.
+Where whatever is an integer from 1 to 99. The default priority for repositories is 99. The repositories with the lowest numerical priority number have the highest priority. 
