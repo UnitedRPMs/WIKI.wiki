@@ -13,6 +13,8 @@
 
 ## [Mixes of 3rd party repositories with UnitedRPMs](https://github.com/UnitedRPMs/packages/wiki/Mixes-of-3rd-party-repositories-with-UnitedRPMs)
 
+## [i686 support in UnitedRPMs](https://github.com/UnitedRPMs/packages/wiki/i686-support-in-UnitedRPMs)
+
 ***
 
 ## [Github Tutorial For Beginners](https://guides.github.com/activities/hello-world/)
