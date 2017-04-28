@@ -11,4 +11,4 @@ The packages have no owner; here is contribution... But generally has maintainer
 
 
 
-Note: If you put a new package in our github repositories and you want forget it... then please no add it here. Remember our  users install it and if you forgot update the package, you will broke the harmony. We don't need people exclaims crap here. Remember maintains constantly your packages.
+Note: If you put a new package in our github repositories and you want forget it... then please no add it here. Remember our  users installs it and if you forgot update the package, you will broke the harmony. We don't need people exclaims crap here. Remember maintains constantly your packages.
