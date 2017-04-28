@@ -23,5 +23,7 @@ First, check our Wiki page for solutions to common problems.
 
 * Include the exact text of any error messages if applicable (or upload screenshots).
 
-`fpaste --sysinfo`
+* A complete log with dnf `/var/log/dnf.log`
+
+* `fpaste --sysinfo`
 and paste the output link here.
