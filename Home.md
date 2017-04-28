@@ -11,7 +11,7 @@
 
 ## [Our Git repositories and build tools](https://github.com/UnitedRPMs/packages/wiki/Our-Git-repositories-and-build-tools)
 
-## [Mixes of 3rd party repositories with UnitedRPMs](https://github.com/UnitedRPMs/packages/wiki/Mixes-of-thirdparty-repositories-with-UnitedRPMs)
+## [Mixes of 3rd party repositories with UnitedRPMs](https://github.com/UnitedRPMs/packages/wiki/Mixes-of-3rd-party-repositories-with-UnitedRPMs)
 
 ***
 
