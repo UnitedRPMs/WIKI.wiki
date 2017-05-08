@@ -1,7 +1,7 @@
 ![](https://raw.githubusercontent.com/UnitedRPMs/unitedrpms.github.io/master/logo.png)
 
 
-## [How should I begin to help to UnitedRPMs?](https://github.com/UnitedRPMs/packages/wiki/How-should-I-begin-to-help-to-UnitedRPMs%3F)
+## [How should I begin to help to UnitedRPMs?](https://github.com/UnitedRPMs/packages/wiki/How-can-I-help-for-UnitedRPMs%3F)
 
 ## [How to Report an Issue](https://github.com/UnitedRPMs/packages/wiki/How-to-Report-an-Issue)
 
