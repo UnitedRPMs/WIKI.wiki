@@ -17,6 +17,9 @@
 
 ## [i686 support in UnitedRPMs](https://github.com/UnitedRPMs/packages/wiki/i686-support-in-UnitedRPMs)
 
+## [Code of conduct](https://github.com/UnitedRPMs/packages/wiki/Code-of-conduct)
+
+
 ***
 
 ## [Github Tutorial For Beginners](https://guides.github.com/activities/hello-world/)
