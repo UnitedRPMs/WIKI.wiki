@@ -51,7 +51,7 @@ The UnitedRPMs project value technical correctness. When seeking, or giving, hel
 Fedora-based distributions have their own support fora and users of those distributions should be actively encouraged to seek support there. These distributions often use different packages, package versions, repositories, and make custom system configurations silently, practically rendering support for such projects within UnitedRPMs impossible. 
 
 ### Personal topics/rants
-Rants and complaints are actively discouraged. This type of content is much better suited to a blog or other personal web space and are considered undesirable in the Arch community. Your contributions should be open, productive and inviting to all participants. Also see Respect other operating systems and projects.
+Rants and complaints are actively discouraged. This type of content is much better suited to a blog or other personal web space and are considered undesirable in the UnitedRPMs project. Your contributions should be open, productive and inviting to all participants. Also see Respect other operating systems and projects.
 
 ### Avoid controversy/controversial topics
 There is no explicit list of topics considered to be "trollish", controversial or provocative, but in the past, posts pertaining to Religion, Sports, Race, Nationalism and Politics have invariably been closed. Therefore, specifically avoid these and all divisive topics in the UnitedRPMs project. The staff certainly realize that such issues are deeply ingrained human realities. However, this is a technical community and is not intended nor able to effectively facilitate such commentary nor the resulting unrest.
