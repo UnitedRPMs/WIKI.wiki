@@ -11,7 +11,7 @@ Maligning other projects or distributions, or any other operating systems and th
 Kindly show respect toward the volunteers, users and communities of other projects, distributions and operating systems as well. Views, experiences and opinions are always welcome, but unproductive slander is not.
 
 ### Respect the staff (founders)
-Support staff have been chosen for their ability to exercise consistently good judgement and shall have the final say. Note that UnitedRPMs is not run as a democracy. The staff shall always attempt to implement universally peaceful solutions, but in the end, are charged with the responsibility of maintaining peaceful, civil order for the majority of the community. Therefore, they cannot always please everyone with the decisions made. Please do your part to contribute to a healthy project.
+Support staff have been chosen for their ability to exercise consistently good judgement and shall have the final say. The staff shall always attempt to implement universally peaceful solutions, but in the end, are charged with the responsibility of maintaining peaceful, civil order for the majority of the community. Therefore, they cannot always please everyone with the decisions made. Please do your part to contribute to a healthy project.
 
 **Compromise for the staff**
 
