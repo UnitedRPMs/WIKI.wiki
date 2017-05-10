@@ -1,5 +1,5 @@
 
-The minimum necessary standards when interacting with others in UnitedRPMs project comprise four main points.
+The minimum necessary standards when interacting with others in UnitedRPMs project comprise Three main points.
 
 ## Respect
 ### Respect other users
