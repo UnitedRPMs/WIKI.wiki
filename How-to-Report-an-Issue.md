@@ -5,7 +5,7 @@ First, check our Wiki page for solutions to common problems.
 
 * Register an account with 'github' (already have a account?, omit it).
 
-* Go to our issue tracker on [GitHub](https://github.com/UnitedRPMs/packages/issues). 
+* Go to our issue tracker on [GitHub](https://github.com/UnitedRPMs/issues/issues). 
 
 * Search for existing issues using the search field at the top of the page.
 
@@ -26,4 +26,5 @@ First, check our Wiki page for solutions to common problems.
 * A complete log with dnf `/var/log/dnf.log`
 
 * `fpaste --sysinfo`
+
 and paste the output link here.
