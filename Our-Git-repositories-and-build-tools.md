@@ -8,8 +8,10 @@ Each repository in UnitedRPMs is possible thanks to contributors. Do you want to
 
 We use containers and variuos CI services, also two powerfull tools called [Mock-travis](https://github.com/UnitedRPMs/travis-rpm-builder) and [Unibuild](https://github.com/UnitedRPMs/unibuild). Unibuild uses a similar system to [mock](https://github.com/rpm-software-management/mock/wiki), but with fasts results and automatized process intelligent.
 
+**All repository has a travis task build; it is useful for test your changes, and not upload directly to the cloud or Travis-Mock.** 
 
-# What are you not allowed to do?
+
+**# What are you not allowed to do?**
 
 If you are a member of team; You can't touch a repository with important packages (see below) after 48/56 hrs, of the recent commit; why? Generally we have our tools building packages with massive dependencies, ffmpeg, x265, x264, libbluray:
  
