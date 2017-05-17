@@ -1,5 +1,3 @@
-# How to enable the UnitedRPMs repository in your system
-
 ## Command Line Setup
 
 **For Fedora 24:**
