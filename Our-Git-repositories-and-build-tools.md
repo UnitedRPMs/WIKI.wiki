@@ -18,5 +18,5 @@ If you are a member of team; You can't touch a repository with important package
 * [5 building stages for important packages](https://trello.com/b/sp1OONkU/the-massrebuild-tree)
 * [Important Dependency Lists](http://rpmfusion.org/ImportantDependencyLists#Important_Dependency_lists)  
 
-Then, the results if you touch it in the same instant the git repository, you will broke the automatic massive rebuild and it can cause broken packages.
+Then, the results if you touch it in the same instant the git repository, you will broke the automatic massive rebuild.
 
