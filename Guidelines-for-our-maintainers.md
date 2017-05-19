@@ -3,9 +3,9 @@
 
 2) If the package need more of 55 minutes for build; you need use only unibuild tool with Circle CI or Codefresh.
 
-3) Avoid build with exaggerated verbose mode, it stops the build in travisCI.
+3) Avoid build with exaggerated verbose mode, it stops the build in travisCI. Read about [Silent Rules](https://www.gnu.org/software/automake/manual/html_node/Automake-Silent-Rules.html) 
 
-4) Maintain constantly your packages.
+4) Maintain constantly [https://github.com/UnitedRPMs/WIKI/wiki/Who-maintains-our-packages](your package).
 
 5) Precaution with packages who requires a massive rebuild.
 
