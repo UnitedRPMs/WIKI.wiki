@@ -5,7 +5,7 @@
 
 3) Avoid build with exaggerated verbose mode, it stops the build in travisCI. Read about [Silent Rules](https://www.gnu.org/software/automake/manual/html_node/Automake-Silent-Rules.html) 
 
-4) Maintain constantly [https://github.com/UnitedRPMs/WIKI/wiki/Who-maintains-our-packages](your package).
+4) Maintain constantly [your package](https://github.com/UnitedRPMs/WIKI/wiki/Who-maintains-our-packages)
 
 5) Precaution with packages who requires a massive rebuild.
 
