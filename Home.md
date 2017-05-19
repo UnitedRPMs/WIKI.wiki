@@ -4,7 +4,7 @@
 
 ## [Principles of UnitedRPMs Project](https://github.com/UnitedRPMs/packages/wiki/Principles-of-UnitedRPMs-Project)
 
-## [How should I begin to help to UnitedRPMs?](https://github.com/UnitedRPMs/packages/wiki/How-can-I-help-for-UnitedRPMs%3F)
+## [How should I begin to help to UnitedRPMs?](https://github.com/UnitedRPMs/packages/wiki/How-can-I-help-for-UnitedRPMs)
 
 ## [How to Report an Issue](https://github.com/UnitedRPMs/packages/wiki/How-to-Report-an-Issue)
 
