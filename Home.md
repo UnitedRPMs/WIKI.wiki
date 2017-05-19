@@ -25,6 +25,9 @@
 
 ***
 
+## [Guidelines for our maintainers](https://github.com/UnitedRPMs/WIKI/wiki/Guidelines-for-our-maintainers)
+
+
 ## [Github Tutorial For Beginners](https://guides.github.com/activities/hello-world/)
 
 ## [Repository: building, add package, move to new storage](https://github.com/UnitedRPMs/packages/wiki/Repository:-building,-add-package,-move-to-new-storage)
