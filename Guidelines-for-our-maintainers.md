@@ -17,4 +17,4 @@
 
 9) Preferably use downloadable [source code](https://fedoraproject.org/wiki/Packaging:SourceURL?rd=Packaging/SourceURL). 
 
-10) Use a ".gitignore" file, it avoids filling our repositories with garbage.
+10) Use a "[.gitignore](https://git-scm.com/docs/gitignore)" file, it avoids filling our repositories with garbage.
