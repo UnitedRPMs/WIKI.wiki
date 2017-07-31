@@ -14,6 +14,8 @@ There are cases where UnitedRPMs maintains some official multimedia packages, fo
 
 3) Do not use "Provides" in an ".spec" file unless the package is to be renamed, for example when 'potato' became 'mr-potato'. If the package is an alternate version of an already existing package, use "Conflicts" (and "Provides" if that package is required by others). 
 
+4) If you uses patches/tips from other sources; carefully check all files. Carefully check the ".spec" and any patch file for avoid malicious commands. rpmlint is a great tool for check.
+
 
 ## Disowning/Unmaintain Packages
 
