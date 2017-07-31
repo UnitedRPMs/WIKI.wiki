@@ -27,6 +27,7 @@
 
 ## [Guidelines for our maintainers](https://github.com/UnitedRPMs/WIKI/wiki/Guidelines-for-our-maintainers)
 
+## [Maintaining packages](https://github.com/UnitedRPMs/WIKI/wiki/Maintaining-packages)
 
 ## [Github Tutorial For Beginners](https://guides.github.com/activities/hello-world/)
 
