@@ -7,7 +7,7 @@
 
 4) Maintain constantly [your package](https://github.com/UnitedRPMs/WIKI/wiki/Who-maintains-our-packages).
 
-5) Precaution with packages who requires a massive rebuild.
+5) Precaution with packages who requires a massive rebuild (specially ffmpeg, x264, x265, faad2...)
 
 6) Make a clean "[.spec](https://docs.fedoraproject.org/ro/Fedora_Draft_Documentation/0.1/html/RPM_Guide/ch08s02s03.html)" file, other maintainers can understand and help.
 
@@ -17,4 +17,12 @@
 
 9) Preferably use downloadable [source code](https://fedoraproject.org/wiki/Packaging:SourceURL?rd=Packaging/SourceURL). 
 
+- Generally we are using "Commit Revisions" sometimes sources from some git service applies some patches solving issues. Then if you use these model, you can make the changes fastly. 
+ 
+- If you update with some recent commit; then the release must always be incremental.
+
 10) Use a "[.gitignore](https://git-scm.com/docs/gitignore)" file, it avoids filling our repositories with garbage.
+
+11) Cycle updates
+
+- We are using a similar model to "Rolling Release". Example if you update "foo" to 4.0, then "foo" is updated with the same version in each Fedora version... but we need avoid to update with alpha versions. You can use only in extreme case where you can't solve some critical issue.
