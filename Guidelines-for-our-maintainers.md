@@ -25,5 +25,4 @@
 
 11) Cycle updates
 
-- We are using a similar model to "Rolling Release". Example if you update "foo" to 4.0, then "foo" is updated with the same version in each Fedora version... but we need avoid to update with alpha versions. You can use a 
- alpha version only in extreme case where you can't solve some critical issue.
+- We are using a similar model to "Rolling Release". Example if you update "foo" to 4.0, then "foo" is updated with the same version in each Fedora version... but we need avoid to update with alpha versions. You can use alpha version only in extreme case where you can't solve some critical issue.
