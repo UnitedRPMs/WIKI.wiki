@@ -15,7 +15,7 @@ We use containers and variuos CI services, also two powerfull tools called [Mock
 
 If you are a member of team; You can't touch a repository with important packages (see below) after 48/56 hrs, of the recent commit; why? Generally we have our tools building packages with massive dependencies, ffmpeg, x265, x264, libbluray:
  
-* [5 building stages for important packages](https://trello.com/b/sp1OONkU/the-massrebuild-tree)
+* [Dependecy Tracking](https://github.com/UnitedRPMs/dependency-tracking)
 * [Important Dependency Lists](http://rpmfusion.org/ImportantDependencyLists#Important_Dependency_lists)  
 
 Then, the results if you touch it in the same instant the git repository, you will broke the automatic massive rebuild.
