@@ -10,6 +10,8 @@ We use containers and variuos CI services, also two powerfull tools called [Mock
 
 **All repository has a travis task build; it is useful for test your changes, and not upload directly to the cloud or Travis-Mock.** 
 
+# Our rpm repository
+We only use Fedora + UnitedRPMs repository. This guarantees our packages working correctly; without the intervention of other third-party repositories.
 
 # What are you not allowed to do?
 
