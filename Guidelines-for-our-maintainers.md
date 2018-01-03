@@ -11,7 +11,7 @@
 
 6) Make a clean "[.spec](https://docs.fedoraproject.org/ro/Fedora_Draft_Documentation/0.1/html/RPM_Guide/ch08s02s03.html)" file, other maintainers can understand and help.
 
-7) Check if your dependencies is availables for all.
+7) Check if your dependencies is availables for all (Avoid the use of other (s) third-party repositories, also COPRs); We don't need others repositories.
 
 8) If you are going to work directly with the UnitedRPMs repository, do not leave your work unfinished. Make a fork and work there first.
 
