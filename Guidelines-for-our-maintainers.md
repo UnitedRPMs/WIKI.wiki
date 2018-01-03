@@ -17,7 +17,7 @@
 
 9) Preferably use downloadable [source code](https://fedoraproject.org/wiki/Packaging:SourceURL?rd=Packaging/SourceURL). Never put a tarball/binary/rpms in the git repository.
 
-- Generally we are using "Commit Revisions" sometimes sources from some git service applies some patches solving issues. Then if you use these model, you can make the changes fastly. 
+- Generally we are using "Commit Revisions" sometimes sources from some git service applies some patches solving issues. Then if you use these model, you can make the changes fastly. You can find an example [here](https://github.com/UnitedRPMs/freshplayerplugin/blob/master/freshplayerplugin.spec)
  
 - If you update with some recent commit; then the release must always be incremental.
 
