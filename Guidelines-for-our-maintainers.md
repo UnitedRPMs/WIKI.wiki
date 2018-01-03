@@ -1,5 +1,5 @@
 
-1) The name of the git repository, is the same of the "[.spec](https://docs.fedoraproject.org/ro/Fedora_Draft_Documentation/0.1/html/RPM_Guide/ch08s02s03.html)" file. 
+1) The name of the git repository, is the same of the "[.spec](https://fedoraproject.org/wiki/How_to_create_an_RPM_package)" file. 
 
 2) If the package need more of 55 minutes for build; you need use only [unibuild tool](https://github.com/UnitedRPMs/unibuild) with Circle CI or Codefresh.
 
