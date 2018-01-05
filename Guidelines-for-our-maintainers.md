@@ -15,7 +15,7 @@
 
 8) If you are going to work directly with the UnitedRPMs repository, do not leave your work unfinished. Make a fork and work there first.
 
-9) Preferably use downloadable [source code](https://fedoraproject.org/wiki/Packaging:SourceURL?rd=Packaging/SourceURL). Never put a tarball/binary/rpms in the git repository. Our tools (unibuild) download automatically downloables sources.
+9) Preferably use downloadable [source code](https://fedoraproject.org/wiki/Packaging:SourceURL?rd=Packaging/SourceURL). Never put a tarball/binary/rpms in the git repository. Our tools (unibuild) downloads automatically downloables sources.
 
 - Generally we are using "Commit Revisions" sometimes sources from some git service applies some patches solving issues. Then if you use these model, you can make the changes fastly. You can find an example [here](https://github.com/UnitedRPMs/freshplayerplugin/blob/master/freshplayerplugin.spec).
  
