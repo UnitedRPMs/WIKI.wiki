@@ -21,6 +21,8 @@
  
 - If you update with some recent commit; then the release must always be incremental.
 
+- You can use svn sources, read "Svn sources in UnitedRPMs"
+
 10) Use a "[.gitignore](https://git-scm.com/docs/gitignore)" file, it avoids filling our repositories with garbage. "[Here our basic template](https://raw.githubusercontent.com/UnitedRPMs/faac/master/.gitignore)" .
 
 11) Cycle updates
