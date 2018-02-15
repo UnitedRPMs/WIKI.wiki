@@ -29,3 +29,11 @@
 11) Cycle updates
 
 - We are using a similar model to "Rolling Release". Example if you update "foo" to 4.0, then "foo" is updated with the same version in each Fedora version... but we need avoid to update with alpha versions. You can use alpha version only in extreme case where you can't solve some critical issue.
+
+12) What packages can we distribute here?
+
+We believe in a world without ties; but we should adhere to certain points, which are inevitable. Generally, our repositories can only contain ".spec", patches, conf... files; and never brute code. Example: You love a new video player, and you want to make a fork here in UnitedRPMs, you can not make it. Make your fork in your own account, and if you want a rpm, then do it in UnitedRPMs.
+
+- The question is; Is it beneficial for the project?
+  - Avoid DMCA violations; https://github.com/github/dmca
+  - Avoid controversial packages
