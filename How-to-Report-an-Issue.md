@@ -15,7 +15,7 @@ First, check our Wiki page for solutions to common problems.
 
 * Descriptive title - use keywords so others can find your bug (avoiding duplicates).
 
-* Include version and [release](http://www.rpm.org/max-rpm/ch-rpm-file-format.html) of rpm/spec package.
+* Include version and [release](http://ftp.rpm.org/max-rpm/s1-rpm-build-creating-spec-file.html) of rpm/spec package.
 
 * Steps to trigger the problem that are specific, and repeatable.
 
