@@ -1,4 +1,4 @@
-First, check our Wiki page for solutions to common problems.
+First, check our [Wiki](https://github.com/UnitedRPMs/WIKI/wiki) page for solutions to common problems.
 
 
 ## How to file a bug
