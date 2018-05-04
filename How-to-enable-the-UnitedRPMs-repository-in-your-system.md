@@ -1,6 +1,6 @@
 ## Command Line Setup
 
-**For Fedora 25-28:**
+**For Fedora 26-29:**
 
 ```
 1) su
