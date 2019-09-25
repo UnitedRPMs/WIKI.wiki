@@ -1,6 +1,6 @@
 ## Command Line Setup
 
-**For Fedora 29-31:**
+**For Fedora 29-32:**
 
 ```
 1) su
@@ -31,7 +31,7 @@ You can (*and must if feel doubts!*) check the GPG signature and hash sums of ev
 Video playback:
 ```
 # dnf update
-# dnf install vlc mpv ffmpeg gnome-mpv
+# dnf install vlc mpv ffmpeg celluloid
 ```
 
 Complete Gstreamer framework with all codecs:
