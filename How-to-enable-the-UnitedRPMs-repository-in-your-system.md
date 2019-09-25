@@ -37,7 +37,7 @@ Video playback:
 Complete Gstreamer framework with all codecs:
 
 ```
-# dnf install gstreamer{1,}-{ffmpeg,libav,plugins-{good,ugly,bad{,-free,-nonfree}}} --setopt=strict=0
+# dnf install gstreamer1-{libav,plugins-{good,ugly,bad{-free,-nonfree}}} --setopt=strict=0
 ```
 
 Chromium, Opera and Brave with HTML5 Multimedia support:
