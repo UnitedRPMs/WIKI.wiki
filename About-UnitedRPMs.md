@@ -6,7 +6,7 @@ Well, to maintain a solution for people with unstable Fedora distributions, impr
 
 ## Why doesn't UnitedRPMs contribute to others Third-Party projects?
 
-Our model of development and organizational structure are very different. UnitedRPMs provides new packages/updated packages, but the significative difference is UnitedRPMs works in a similar model Rolling Release; example you have ffmpeg 4.2.1 in Fedora 32, then you have ffmpeg 3.3.4 in Fedora 30... 
+Our model of development and organizational structure are very different. UnitedRPMs provides new packages/updated packages, but the significative difference is UnitedRPMs works in a similar model Rolling Release; example you have ffmpeg 4.2.1 in Fedora 32, then you have ffmpeg 4.2.1 in Fedora 30... 
 
 Each package is released when a new version is tested and ready. Other differency, UnitedRPMs is a do-ocracy project; in which individuals choose roles and tasks for themselves and execute them. Example: “Jeez, why does Mary get to decide what everyone eats and when they work? Who put her in charge?” Older and wiser heads will say, “This is a do-ocracy. If you think you can do Mary’s job, and you want to, then get up therae and do it. She’ll probably be relieved. If not, don’t be a jerk and make a big stink about it, or else she’ll stop working so hard and we won’t have anything to eat!”. 
 
