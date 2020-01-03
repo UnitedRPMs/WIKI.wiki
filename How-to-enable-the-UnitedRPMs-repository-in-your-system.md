@@ -1,11 +1,9 @@
 ## Command Line Setup
 
-**For Fedora 29-32:**
+**For Fedora 30-32:**
 
 ```
-1) su
-
-2) dnf -y install https://github.com/UnitedRPMs/unitedrpms/releases/download/15/unitedrpms-$(rpm -E %fedora)-15.fc$(rpm -E %fedora).noarch.rpm
+1) sudo dnf -y install https://github.com/UnitedRPMs/unitedrpms/releases/download/15/unitedrpms-$(rpm -E %fedora)-15.fc$(rpm -E %fedora).noarch.rpm
 ```
 
 ## How to import our gpg key
@@ -13,7 +11,7 @@
 Our GPG key is integrated in every `unitedrpms-*.noarch.rpm` package. You can also import it manually:
 
 ```
-# rpm --import https://raw.githubusercontent.com/UnitedRPMs/unitedrpms/master/URPMS-GPG-PUBLICKEY-Fedora
+# sudo rpm --import https://raw.githubusercontent.com/UnitedRPMs/unitedrpms/master/URPMS-GPG-PUBLICKEY-Fedora
 ```
 
 ## How to check if your rpm is compromised?
@@ -30,31 +28,32 @@ You can (*and must if feel doubts!*) check the GPG signature and hash sums of ev
 
 Video playback:
 ```
-# dnf update
-# dnf install vlc mpv ffmpeg celluloid
+# sudo dnf update
+# sudo dnf install vlc mpv ffmpeg celluloid
 ```
 
 Complete Gstreamer framework with all codecs:
 
 ```
-# dnf install gstreamer1-{libav,plugins-{good,ugly,bad{-free,-nonfree}}} --setopt=strict=0
+# sudo dnf install gstreamer1-{libav,plugins-{good,ugly,bad{-free,-nonfree}}} --setopt=strict=0
 ```
 
-Chromium, Opera and Brave with HTML5 Multimedia support:
+Chromium,Opera and Brave with HTML5 Multimedia support:
 
 ```
-# dnf install chromium-freeworld opera brave
+# sudo dnf install chromium-freeworld opera brave
 ```
 
 Gradio - superb playbox with the radiostations from around the world
 ```
-# dnf install gradio
+# sudo dnf install gradio
 ```
 
 Need to work or relax with multimedia? No problemo
 
 ```
-# dnf install kdenlive openshot kodi obs-studio spotify-client handbrake devede deedbeef
+# sudo dnf install kdenlive openshot cinelerra kodi obs-studio spotify-client handbrake devede deedbeef winff videomorph curlew
+
 ```
 -----
 
