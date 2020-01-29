@@ -1,5 +1,7 @@
 ![](https://raw.githubusercontent.com/UnitedRPMs/unitedrpms.github.io/master/logo.png)
 
+## [Disclaimer](https://github.com/UnitedRPMs/WIKI/wiki/Disclaimer)
+
 ## [How to enable the UnitedRPMs repository in your system](https://github.com/UnitedRPMs/WIKI/wiki/How-to-enable-the-UnitedRPMs-repository-in-your-system)
 
 ## [About UnitedRPMs Project](https://github.com/UnitedRPMs/WIKI/wiki/About-UnitedRPMs)
