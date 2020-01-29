@@ -2,7 +2,7 @@ UnitedRPMs is young project who maintains multimedia codecs and other software a
 
 ## What is the purpose of this project?
 
-Well, to maintain a solution for people with unstable Fedora distributions, improve our technical skills, create a Copr-like build system for package incompatibles with the Fedora Project. UnitedRPMs it's not a branch maintenance of other projects, it is only a way to give the user a fast solution without bureaucracy or where everyone can help.
+Well, to maintain a solution for people with stable/unstable Fedora distributions, improve our technical skills, create a Copr-like build system for package incompatibles with the Fedora Project. UnitedRPMs it's not a branch maintenance of other projects, it is only a way to give the user a fast solution without bureaucracy or where everyone can help.
 
 ## Why doesn't UnitedRPMs contribute to others Third-Party projects?
 
