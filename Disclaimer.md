@@ -1,4 +1,4 @@
-The UnitedRPMs project a solution for people with stable/unstable Fedora distributions, improve our technical skills, create a Copr-like build system for package incompatibles with the Fedora Project. UnitedRPMs it's not a branch maintenance of other projects or a copy of others third-party repositories, it is only a way to give the user a fast solution where everyone can help. Commit && push; Collaborative work.
+The UnitedRPMs project is a solution for people with stable/unstable Fedora distributions, improve our technical skills, create a Copr-like build system for package incompatibles with the Fedora Project. UnitedRPMs it's not a branch maintenance of other projects or a copy of others third-party repositories, it is only a way to give the user a fast solution where everyone can help. Commit && push; Collaborative work.
 
 All modifications and additions to the file contributed by third parties.
 
